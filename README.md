@@ -88,7 +88,7 @@ layout:
 
 ## 开发与验证
 
-开发测试需要 Node.js 20.19 或更高版本，以运行 Hexo 8；插件运行时仍兼容 Hexo 7 的 Node.js 要求。
+开发和测试推荐使用 Node.js 24.15.0 或更高的 24.x 版本。cssnano 和 jsdom 也支持 Node.js 22.22.3 及以上的 22.x 版本，或 Node.js 26 及以上版本。插件运行时仍兼容 Hexo 7 的 Node.js 要求。
 
 ```sh
 npm ci
